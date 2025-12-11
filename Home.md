@@ -27,7 +27,7 @@ Esta Wiki está organizada en secciones para facilitar la comprensión del proye
 ### 🏠 [[Home](https://claude.ai/chat/Home)](./Home) 
 Presentación general del proyecto, arquitectura y guía de navegación.
 
-### 🔄 [[Metodología SCRUM](https://claude.ai/chat/Metodolog%C3%ADa-SCRUM)](./Metodología-SCRUM)
+### 🔄 [[Metodología SCRUM](https://github.com/Agsergio04/proyecto-intermodular-david/wiki/Metodolog%C3%ADa-SCRUM)](./Metodología-SCRUM)
 Explicación detallada de cómo hemos implementado SCRUM:
 - Ceremonias (Planning, Daily, Review, Retrospective)
 - Duración de sprints (1 semana)
