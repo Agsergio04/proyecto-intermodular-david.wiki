@@ -24,7 +24,7 @@
 
 Esta Wiki está organizada en secciones para facilitar la comprensión del proyecto:
 
-### 🏠 [[Home](https://claude.ai/chat/Home)](./Home) (Esta página)
+### 🏠 [[Home](https://claude.ai/chat/Home)](./Home) 
 Presentación general del proyecto, arquitectura y guía de navegación.
 
 ### 🔄 [[Metodología SCRUM](https://claude.ai/chat/Metodolog%C3%ADa-SCRUM)](./Metodología-SCRUM)
