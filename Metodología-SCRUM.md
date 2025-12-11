@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Metodología SCRUM - PrepáraT</h1>
+<!--StartFragment--><html><head></head><body><h1>Metodología SCRUM - PreguntaT</h1>
 <h2>Introducción</h2>
-<p>El proyecto <strong>PrepáraT (InterviewAI)</strong> se ha desarrollado siguiendo la metodología <strong>SCRUM</strong>, un marco de trabajo ágil que permite entregar valor de forma iterativa e incremental mediante sprints de duración fija.</p>
+<p>El proyecto <strong>PreguntaT</strong> se ha desarrollado siguiendo la metodología <strong>SCRUM</strong>, un marco de trabajo ágil que permite entregar valor de forma iterativa e incremental mediante sprints de duración fija.</p>
 <hr>
 <h2>📋 ¿Qué es SCRUM?</h2>
 <p><strong>SCRUM</strong> es un marco de trabajo ágil para gestión de proyectos que se basa en:</p>
@@ -296,7 +296,7 @@ Estado: ✅ Desplegable en staging
 
 ## Introducción
 
-El proyecto **PrepáraT (InterviewAI)** se ha desarrollado siguiendo la metodología **SCRUM**, un marco de trabajo ágil que permite entregar valor de forma iterativa e incremental mediante sprints de duración fija.
+El proyecto **PreguntaT** se ha desarrollado siguiendo la metodología **SCRUM**, un marco de trabajo ágil que permite entregar valor de forma iterativa e incremental mediante sprints de duración fija.
 
 ---
 
