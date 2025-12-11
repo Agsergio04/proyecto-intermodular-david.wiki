@@ -1,21 +1,21 @@
-# Planificación de Sprints - PreguntaT
+# Planificación de Sprints 
 
 ## Visión General
 
 El proyecto InterviewAI se estructura en **6 sprints** con una duración de **1 semana cada uno**, siguiendo una secuencia lógica de desarrollo desde la configuración inicial hasta el despliegue en producción y optimizaciones finales.
 
-**Duración Total del Proyecto:** 6 semanas  
-**Equipo:** 2 Desarrolladores Full-Stack (1 Backend/DevOps, 1 Frontend)  
+**Duración Total del Proyecto:** 6 semanas
+**Equipo:** 2 Desarrolladores Full-Stack (1 Backend/DevOps, 1 Frontend)
 **Metodología:** Agile/Scrum con iteraciones semanales
 
 ---
 
-## Sprint 1: Configuración Base e Infraestructura (Semana 1)
+## Sprint 1: Configuración Base e Infraestructura
 
 ### Fechas
-- **Inicio:** Semana 1 (Lunes)
-- **Fin:** Semana 1 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 31 de octubre de 2025 (jueves)
+- **Fin:** 6 de noviembre de 2025 (miércoles)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -39,13 +39,13 @@ Este sprint establece la **base sólida** sobre la que se construirá el resto d
 
 ### Entregables Esperados
 
-- [ ] Repositorio Git inicializado con estructura de carpetas
-- [ ] Docker Compose con servicios: Backend, Frontend, MongoDB, Redis
-- [ ] Schema MongoDB completo en Mongoose
-- [ ] Endpoint POST `/api/ai/preprocess-audio` funcional
-- [ ] Componente LoadingScreen reutilizable
-- [ ] InterviewSession.jsx rediseñado
-- [ ] Documentación inicial en README.md
+- [x] Repositorio Git inicializado con estructura de carpetas
+- [x] Docker Compose con servicios: Backend, Frontend, MongoDB, Redis
+- [x] Schema MongoDB completo en Mongoose
+- [x] Endpoint POST `/api/ai/preprocess-audio` funcional
+- [x] Componente LoadingScreen reutilizable
+- [x] InterviewSession.jsx rediseñado
+- [x] Documentación inicial en README.md
 
 ### Tareas Asignadas
 
@@ -95,12 +95,12 @@ Este sprint establece la **base sólida** sobre la que se construirá el resto d
 
 ---
 
-## Sprint 2: Autenticación, CRUD y Configuración (Semana 2)
+## Sprint 2: Autenticación, CRUD y Configuración
 
 ### Fechas
-- **Inicio:** Semana 2 (Lunes)
-- **Fin:** Semana 2 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 7 de noviembre de 2025 (jueves)
+- **Fin:** 13 de noviembre de 2025 (miércoles)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -124,13 +124,13 @@ Este sprint implementa la **lógica de negocio principal** y la **capa de servic
 
 ### Entregables Esperados
 
-- [ ] Endpoints CRUD de entrevistas documentados en API.md
-- [ ] Sistema de estados implementado con transiciones validadas
-- [ ] 5 componentes React reutilizables
-- [ ] Página CreateInterviewPage completa
-- [ ] Validaciones de formulario con React Hook Form
-- [ ] Manejo de errores global
-- [ ] Tests unitarios para servicios backend (>80% cobertura)
+- [x] Endpoints CRUD de entrevistas documentados en API.md
+- [x] Sistema de estados implementado con transiciones validadas
+- [x] 5 componentes React reutilizables
+- [x] Página CreateInterviewPage completa
+- [x] Validaciones de formulario con React Hook Form
+- [x] Manejo de errores global
+- [x] Tests unitarios para servicios backend (>80% cobertura)
 
 ### Tareas Asignadas
 
@@ -181,12 +181,12 @@ Este sprint implementa la **lógica de negocio principal** y la **capa de servic
 
 ---
 
-## Sprint 3: Integración IA (OpenAI/Gemini) (Semana 3)
+## Sprint 3: Integración IA (OpenAI/Gemini)
 
 ### Fechas
-- **Inicio:** Semana 3 (Lunes)
-- **Fin:** Semana 3 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 14 de noviembre de 2025 (viernes)
+- **Fin:** 20 de noviembre de 2025 (jueves)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -210,14 +210,14 @@ Este sprint introduce la **inteligencia artificial** como núcleo de la aplicaci
 
 ### Entregables Esperados
 
-- [ ] Servicio OpenAIService configurado con retry logic
-- [ ] Endpoint POST `/api/ai/analyze-response` con scoring
-- [ ] Endpoint POST `/api/ai/generate-followup` con preguntas dinámicas
-- [ ] Componente LiveInterviewPage con MediaRecorder
-- [ ] AudioVisualizer (forma de onda)
-- [ ] Conexión WebSocket establecida
-- [ ] Componente FeedbackDisplay con scoring visual
-- [ ] Tests mockeados para OpenAI
+- [x] Servicio OpenAIService configurado con retry logic
+- [x] Endpoint POST `/api/ai/analyze-response` con scoring
+- [x] Endpoint POST `/api/ai/generate-followup` con preguntas dinámicas
+- [x] Componente LiveInterviewPage con MediaRecorder
+- [x] AudioVisualizer (forma de onda)
+- [x] Conexión WebSocket establecida
+- [x] Componente FeedbackDisplay con scoring visual
+- [x] Tests mockeados para OpenAI
 
 ### Tareas Asignadas
 
@@ -293,12 +293,12 @@ Este sprint introduce la **inteligencia artificial** como núcleo de la aplicaci
 
 ---
 
-## Sprint 4: Reportes, Analytics y Reestructuración (Semana 4)
+## Sprint 4: Reportes, Analytics y Reestructuración
 
 ### Fechas
-- **Inicio:** Semana 4 (Lunes)
-- **Fin:** Semana 4 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 21 de noviembre de 2025 (viernes)
+- **Fin:** 27 de noviembre de 2025 (jueves)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -322,14 +322,14 @@ Este sprint enfoca en **analítica y reportes**, y **optimización de datos**:
 
 ### Entregables Esperados
 
-- [ ] Endpoint GET `/api/interviews/:id/report` funcional
-- [ ] Generación PDF con plantilla profesional
-- [ ] Exportación JSON y CSV
-- [ ] Dashboard con Chart.js/Recharts
-- [ ] InterviewResultsPage completa
-- [ ] AnalyticsDashboard con 5+ gráficos
-- [ ] Entidades MongoDB reestructuradas
-- [ ] GitinestController para análisis repositorio
+- [x] Endpoint GET `/api/interviews/:id/report` funcional
+- [x] Generación PDF con plantilla profesional
+- [x] Exportación JSON y CSV
+- [x] Dashboard con Chart.js/Recharts
+- [x] InterviewResultsPage completa
+- [x] AnalyticsDashboard con 5+ gráficos
+- [x] Entidades MongoDB reestructuradas
+- [x] GitinestController para análisis repositorio
 
 ### Tareas Asignadas
 
@@ -396,12 +396,12 @@ Este sprint enfoca en **analítica y reportes**, y **optimización de datos**:
 
 ---
 
-## Sprint 5: Validación, Integración Gemini y Optimizaciones (Semana 5)
+## Sprint 5: Validación, Integración Gemini y Optimizaciones
 
 ### Fechas
-- **Inicio:** Semana 5 (Lunes)
-- **Fin:** Semana 5 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 28 de noviembre de 2025 (viernes)
+- **Fin:** 4 de diciembre de 2025 (jueves)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -425,14 +425,14 @@ Este sprint enfoca en **validación y mejora de UX**, integrando Gemini como alt
 
 ### Entregables Esperados
 
-- [ ] Endpoint POST `/api/gemini/generate-questions` funcional
-- [ ] Integración Gemini para validación respuestas
-- [ ] Sistema de puntuación con feedback por respuesta
-- [ ] Cards diferenciadas en dashboard
-- [ ] Filtros por tipo (IA/Manual) funcionales
-- [ ] Menú de entrevista refactorizado
-- [ ] Descarga de reportes desde UI
-- [ ] Docker entrypoint optimizado
+- [x] Endpoint POST `/api/gemini/generate-questions` funcional
+- [x] Integración Gemini para validación respuestas
+- [x] Sistema de puntuación con feedback por respuesta
+- [x] Cards diferenciadas en dashboard
+- [x] Filtros por tipo (IA/Manual) funcionales
+- [x] Menú de entrevista refactorizado
+- [x] Descarga de reportes desde UI
+- [x] Docker entrypoint optimizado
 
 ### Tareas Asignadas
 
@@ -497,12 +497,12 @@ Este sprint enfoca en **validación y mejora de UX**, integrando Gemini como alt
 
 ---
 
-## Sprint 6: Documentación, CI/CD y Despliegue (Semana 6)
+## Sprint 6: Documentación, CI/CD y Despliegue
 
 ### Fechas
-- **Inicio:** Semana 6 (Lunes)
-- **Fin:** Semana 6 (Viernes)
-- **Duración:** 5 días de trabajo
+- **Inicio:** 5 de diciembre de 2025 (viernes)
+- **Fin:** 11 de diciembre de 2025 (jueves)
+- **Duración:** 7 días naturales
 
 ### Objetivos Específicos y Medibles
 
@@ -526,18 +526,18 @@ Este sprint finaliza el proyecto con **documentación exhaustiva** y **automatiz
 
 ### Entregables Esperados
 
-- [ ] Documentación JSDoc generada automáticamente
-- [ ] Workflow `.github/workflows/generate-docs.yml` funcional
-- [ ] Workflow `.github/workflows/docker-publish.yml` funcional
-- [ ] Imágenes Docker publicadas en Docker Hub
-- [ ] `/docs/analisis-competencia.md` completo
-- [ ] `/docs/estructura-organizativa.md` con organigrama
-- [ ] `/docs/presupuesto.md` con costos reales
-- [ ] `/docs/financiacion.md` con plan financiero
-- [ ] `/docs/legislacion.md` con RGPD + políticas
-- [ ] `/docs/recursos.md` con gestión de recursos
-- [ ] Wiki "Planificación de Sprints" actualizado
-- [ ] Aplicación desplegada en producción
+- [x] Documentación JSDoc generada automáticamente
+- [x] Workflow `.github/workflows/generate-docs.yml` funcional
+- [x] Workflow `.github/workflows/docker-publish.yml` funcional
+- [x] Imágenes Docker publicadas en Docker Hub
+- [x] `/docs/analisis-competencia.md` completo
+- [x] `/docs/estructura-organizativa.md` con organigrama
+- [x] `/docs/presupuesto.md` con costos reales
+- [x] `/docs/financiacion.md` con plan financiero
+- [x] `/docs/legislacion.md` con RGPD + políticas
+- [x] `/docs/recursos.md` con gestión de recursos
+- [x] Wiki "Planificación de Sprints" actualizado
+- [x] Aplicación desplegada en producción
 
 ### Tareas Asignadas
 
@@ -615,30 +615,30 @@ Este sprint finaliza el proyecto con **documentación exhaustiva** y **automatiz
 
 ### Tabla Consolidada
 
-| Sprint | Tema | Duración | Horas Est. | Backend | Frontend | Dependencias |
-|--------|------|----------|-----------|---------|----------|--------------|
-| 1 | Setup Base | 5 días | 19.5h | 8h | 9h | Ninguna |
-| 2 | CRUD + Auth | 5 días | 25.5h | 10h | 15.5h | Sprint 1 |
-| 3 | IA (OpenAI) | 5 días | 41h | 22.5h | 18.5h | Sprint 2 |
-| 4 | Reportes + Analytics | 5 días | 46.5h | 24h | 22.5h | Sprint 3 |
-| 5 | Validación + Gemini | 5 días | 29h | 10h | 17h | Sprint 4 |
-| 6 | Docs + CI/CD | 5 días | 40.5h | 25.5h | 11h | Sprint 5 |
-| **TOTAL** | **6 Sprints** | **6 semanas** | **202h** | **100h** | **93h** | - |
+| Sprint | Tema | Duración | Fechas | Horas Est. | Backend | Frontend |
+|--------|------|----------|--------|-----------|---------|----------|
+| 1 | Setup Base | 7 días | 31/10 - 6/11 | 19.5h | 8h | 9h |
+| 2 | CRUD + Auth | 7 días | 7/11 - 13/11 | 25.5h | 10h | 15.5h |
+| 3 | IA (OpenAI) | 7 días | 14/11 - 20/11 | 41h | 22.5h | 18.5h |
+| 4 | Reportes + Analytics | 7 días | 21/11 - 27/11 | 46.5h | 24h | 22.5h |
+| 5 | Validación + Gemini | 7 días | 28/11 - 4/12 | 29h | 10h | 17h |
+| 6 | Docs + CI/CD | 7 días | 5/12 - 11/12 | 40.5h | 25.5h | 11h |
+| **TOTAL** | **6 Sprints** | **6 semanas** | **31/10 - 11/12** | **202h** | **100h** | **93h** |
 
 ### Secuencia Lógica de Desarrollo
 
 ```
-Sprint 1: Setup Base
-    ↓
-Sprint 2: CRUD + Sistema de Estados
-    ↓
-Sprint 3: Inteligencia Artificial (OpenAI)
-    ↓
-Sprint 4: Reportes, Analytics, Reestructuración BD
-    ↓
-Sprint 5: Gemini, Validación, Optimizaciones UX
-    ↓
-Sprint 6: Documentación, CI/CD, Despliegue
+Sprint 1 (31/10 - 6/11): Setup Base
+↓
+Sprint 2 (7/11 - 13/11): CRUD + Sistema de Estados
+↓
+Sprint 3 (14/11 - 20/11): Inteligencia Artificial (OpenAI)
+↓
+Sprint 4 (21/11 - 27/11): Reportes, Analytics, Reestructuración BD
+↓
+Sprint 5 (28/11 - 4/12): Gemini, Validación, Optimizaciones UX
+↓
+Sprint 6 (5/12 - 11/12): Documentación, CI/CD, Despliegue
 ```
 
 Esta secuencia garantiza que cada sprint **depende lógicamente del anterior**, permitiendo:
@@ -654,16 +654,16 @@ Esta secuencia garantiza que cada sprint **depende lógicamente del anterior**, 
 
 ### Estimación por Sprint
 
-| Sprint | Horas Totales | Personas | Horas/Persona | Eficiencia |
-|--------|--------------|----------|--------------|-----------|
-| 1 | 19.5h | 1.5 | 13h | 100% |
-| 2 | 25.5h | 2 | 12.75h | 95% |
-| 3 | 41h | 2 | 20.5h | 90% |
-| 4 | 46.5h | 2 | 23.25h | 85% |
-| 5 | 29h | 2 | 14.5h | 90% |
-| 6 | 40.5h | 2 | 20.25h | 88% |
+| Sprint | Período | Horas Totales | Personas | Horas/Persona | Eficiencia |
+|--------|---------|--------------|----------|--------------|-----------|
+| 1 | 31/10 - 6/11 | 19.5h | 1.5 | 13h | 100% |
+| 2 | 7/11 - 13/11 | 25.5h | 2 | 12.75h | 95% |
+| 3 | 14/11 - 20/11 | 41h | 2 | 20.5h | 90% |
+| 4 | 21/11 - 27/11 | 46.5h | 2 | 23.25h | 85% |
+| 5 | 28/11 - 4/12 | 29h | 2 | 14.5h | 90% |
+| 6 | 5/12 - 11/12 | 40.5h | 2 | 20.25h | 88% |
 
-**Velocidad Promedio:** ~32 horas/sprint (varía según complejidad)  
+**Velocidad Promedio:** ~32 horas/sprint (varía según complejidad)
 **Eficiencia Promedio:** 90% (considerando overhead, debugging, testing)
 
 ---
@@ -751,37 +751,37 @@ Una tarea se considera **"Done"** cuando:
 
 ## Hitos Clave por Sprint
 
-### Sprint 1: Setup Completado ✅
+### Sprint 1 (31/10 - 6/11): Setup Completado ✅
 - Docker Compose funcionando
 - MongoDB con schema completo
 - Componentes UI iniciales
 - Audio preprocessing funcional
 
-### Sprint 2: Funcionalidad Core ✅
+### Sprint 2 (7/11 - 13/11): Funcionalidad Core ✅
 - CRUD entrevistas completo
 - Sistema de estados validado
 - Formularios reutilizables
 - Integración API funcional
 
-### Sprint 3: IA Integrada ✅
+### Sprint 3 (14/11 - 20/11): IA Integrada ✅
 - OpenAI API funcional
 - Análisis de respuestas
 - Preguntas dinámicas
 - Entrevista en vivo con grabación
 
-### Sprint 4: Analytics Ready ✅
+### Sprint 4 (21/11 - 27/11): Analytics Ready ✅
 - Reportes completos
 - Dashboard con gráficos
 - Vistas de resultados
 - Entidades BD optimizadas
 
-### Sprint 5: Validación Completa ✅
+### Sprint 5 (28/11 - 4/12): Validación Completa ✅
 - Gemini integration funcional
 - Sistema puntuación end-to-end
 - UX pulida y optimizada
 - Todas funcionalidades validadas
 
-### Sprint 6: Producción Ready ✅
+### Sprint 6 (5/12 - 11/12): Producción Ready ✅
 - Documentación automática
 - CI/CD pipelines funcionando
 - Docker Hub sincronizado
@@ -792,22 +792,22 @@ Una tarea se considera **"Done"** cuando:
 ## Plan de Comunicación y Reviews
 
 ### Daily Standup (Async)
-- **Cuándo:** Cada mañana (9:00 AM)
+- **Cuándo:** Cada mañana (9:00 AM CET)
 - **Formato:** GitHub Issues o Slack
 - **Contenido:** Qué hice, qué haré, bloqueadores
 
 ### Sprint Planning
-- **Cuándo:** Lunes 10:00 AM
+- **Cuándo:** Lunes 10:00 AM CET
 - **Duración:** 1 hora
 - **Tareas:** Revisar backlog, estimar, asignar
 
 ### Sprint Review
-- **Cuándo:** Viernes 4:00 PM
+- **Cuándo:** Viernes 4:00 PM CET
 - **Duración:** 1 hora
 - **Contenido:** Demo de funcionalidades, feedback
 
 ### Sprint Retrospective
-- **Cuándo:** Viernes 5:00 PM
+- **Cuándo:** Viernes 5:00 PM CET
 - **Duración:** 30 minutos
 - **Contenido:** Qué salió bien, qué mejorar
 
@@ -846,20 +846,20 @@ Una tarea se considera **"Done"** cuando:
 
 Este plan de 6 sprints proporciona una **hoja de ruta clara y estructurada** para el desarrollo de InterviewAI, con:
 
-✅ **Objetivos específicos y medibles** por sprint  
-✅ **Secuencia lógica** de desarrollo  
-✅ **Dependencias claramente identificadas**  
-✅ **Asignación de recursos** realista  
-✅ **Criterios de aceptación** bien definidos  
-✅ **Gestión de riesgos** proactiva  
+✅ **Objetivos específicos y medibles** por sprint
+✅ **Secuencia lógica** de desarrollo con fechas reales
+✅ **Dependencias claramente identificadas**
+✅ **Asignación de recursos** realista
+✅ **Criterios de aceptación** bien definidos
+✅ **Gestión de riesgos** proactiva
 ✅ **Documentación completa** del plan
 
-**Duración Total:** 6 semanas  
-**Horas Estimadas:** 202 horas (100h Backend + 93h Frontend)  
-**Equipo:** 2 desarrolladores full-stack  
+**Período Total:** 31 de octubre - 11 de diciembre de 2025 (6 semanas)
+**Horas Estimadas:** 202 horas (100h Backend + 93h Frontend)
+**Equipo:** 2 desarrolladores full-stack
 **Tasa de Éxito Estimada:** 95% (con gestión adecuada)
 
 ---
 
-**Documento preparado:** Diciembre 2025  
-**Próxima revisión:** Fin de Sprint 1
+**Documento preparado:** 11 de diciembre de 2025
+**Próxima revisión:** Fin de Sprint 1 (6 de noviembre de 2025)
