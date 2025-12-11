@@ -1,4 +1,4 @@
-# Planificación de Sprints - Proyecto InterviewAI
+# Planificación de Sprints - PreguntaT
 
 ## Visión General
 
