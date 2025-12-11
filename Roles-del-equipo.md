@@ -1,6 +1,4 @@
-<html>
-<body>
-# </html>Roles del Equipo - PrepáraT
+# Roles del Equipo - PrepáraT
 
 ## Introducción
 
