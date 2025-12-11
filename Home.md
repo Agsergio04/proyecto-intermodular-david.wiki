@@ -62,6 +62,11 @@ Cada sprint incluye:
 - Riesgos identificados y mitigaciones
 - Retrospectivas (sprints completados)
 
+
+### [[Gestión de Recursos y Tiempos](https://github.com/Agsergio04/proyecto-intermodular-david/wiki/Gesti%C3%B3n-de-Recursos-y-Tiempos)]
+
+- Planificación de recursos accesibles para todos, tiempo empleado en cada sprint, reuniones, etc...
+
 ---
 
 ## 🛠️ Tecnologías Utilizadas
