@@ -150,7 +150,7 @@ Cada sprint incluye:
 - 📄 [**[recursos.md](https://github.com/Agsergio04/proyecto-intermodular-david/blob/main/docs/recursos.md)**](../docs/recursos.md) - Gestión de recursos materiales, humanos y tiempos
 - 📄 [**[legislacion.md](https://github.com/Agsergio04/proyecto-intermodular-david/blob/main/docs/legislacion.md)**](../docs/legislacion.md) - Cumplimiento RGPD, cookies, términos de servicio, accesibilidad
 - 📄 [**[API.md](https://claude.ai/docs/API.md)**](../docs/API.md) - Documentación de endpoints REST
-- 📄 [**[estructura-organizativa.md](https://claude.ai/docs/estructura-organizativa.md)**](../docs/estructura-organizativa.md) - Organigrama y estructura empresarial
+- 📄 [**[estructura-organizativa.md](https://github.com/Agsergio04/proyecto-intermodular-david/blob/main/docs/estructura-organizativa.md)**](../docs/estructura-organizativa.md) - Organigrama y estructura empresarial
 
 ### Código Documentado
 - 📚 **JSDoc:** >90% de funciones documentadas
