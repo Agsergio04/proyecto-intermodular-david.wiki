@@ -454,12 +454,6 @@ La gestión de recursos y tiempos en PrepáraT se ha caracterizado por:
 
 **Resultado:** Proyecto en tiempo, alta calidad, equipo motivado y aprendiendo continuamente.
 
----
-
-**Ver también:**
-- [[Metodología SCRUM](https://claude.ai/chat/Metodolog%C3%ADa-SCRUM)](./Metodología-SCRUM) - Implementación de SCRUM
-- [[Roles del Equipo](https://claude.ai/chat/Roles-del-Equipo)](./Roles-del-Equipo) - Rotación de roles por sprint
-- [[Planificación de Sprints](https://claude.ai/chat/Planificaci%C3%B3n-de-Sprints)](./Planificación-de-Sprints) - Detalles de los 6 sprints
 
 ---
 
