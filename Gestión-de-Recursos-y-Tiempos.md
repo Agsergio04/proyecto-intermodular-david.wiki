@@ -78,7 +78,6 @@ Para fomentar el desarrollo de habilidades transversales y evitar cuellos de bot
 
 **Tiempo estimado:** 3-5 horas/sprint (aumenta en Sprint 6)
 
-**Ver detalles completos:** [[Roles del Equipo](https://claude.ai/chat/Roles-del-Equipo)](./Roles-del-Equipo)
 
 ---
 
@@ -96,7 +95,6 @@ Para fomentar el desarrollo de habilidades transversales y evitar cuellos de bot
 | **6** | Docs + CI/CD | 7 días | 5/12 - 11/12 | 40.5h | 42 SP | 40 SP (proy.) | 📅 Planificado |
 | **TOTAL** | 6 Sprints | 6 semanas | 31/10 - 11/12 | **202h** | **232 SP** | **219 SP (est.)** | - |
 
-**Ver planificación detallada:** [[Planificación de Sprints](https://claude.ai/chat/Planificaci%C3%B3n-de-Sprints)](./Planificación-de-Sprints)
 
 ---
 
