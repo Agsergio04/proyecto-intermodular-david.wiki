@@ -1,10 +1,10 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Gestión de Recursos y Tiempos - PrepáraT</h1>
+<!--StartFragment--><html><head></head><body><h1>Gestión de Recursos y Tiempos - PreguntaT</h1>
 
 ## Introducción
 
-Este documento detalla cómo el equipo de PrepáraT ha gestionado los recursos materiales, humanos y temporales durante las 6 semanas del proyecto, incluyendo asignación de tareas, estimaciones, velocidad del equipo y gestión de riesgos temporales.
+Este documento detalla cómo el equipo de PreguntaT ha gestionado los recursos materiales, humanos y temporales durante las 6 semanas del proyecto, incluyendo asignación de tareas, estimaciones, velocidad del equipo y gestión de riesgos temporales.
 
 ---
 
@@ -193,7 +193,7 @@ Story Points Completados
 
 ### Servicios Utilizados
 
-| Servicio | Plan | Límite/Costo | Uso en PrepáraT | Documentación |
+| Servicio | Plan | Límite/Costo | Uso en PreguntaT| Documentación |
 |----------|------|--------------|-----------------|---------------|
 | **OpenAI API** | Pay-as-you-go | $0.01/1K input tokens<br>$0.03/1K output tokens | Análisis respuestas IA<br>Generación preguntas | [[Docs](https://platform.openai.com/docs)](https://platform.openai.com/docs) |
 | **Gemini API** | Free Tier | 60 req/min<br>1,500 req/día | Generación alternativa<br>Validación respuestas | [[Docs](https://ai.google.dev/gemini-api/docs)](https://ai.google.dev/gemini-api/docs) |
@@ -440,7 +440,7 @@ Para gestionar imprevistos y riesgos, cada sprint incluye un **buffer de tiempo 
 
 ## 🎯 Conclusión
 
-La gestión de recursos y tiempos en PrepáraT se ha caracterizado por:
+La gestión de recursos y tiempos en PreguntaT se ha caracterizado por:
 
 ✅ **Planificación realista:** Estimaciones ajustadas con buffer del 10-15%  
 ✅ **Roles rotativos:** Desarrollo de habilidades transversales  
