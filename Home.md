@@ -3,122 +3,6 @@
 <!--StartFragment--><html><head></head><body><h1>🎯 PrepáraT (InterviewAI) - Wiki del Proyecto</h1>
 <p>Bienvenido a la Wiki oficial del proyecto <strong>PrepáraT (InterviewAI)</strong>, una plataforma innovadora de preparación para entrevistas técnicas potenciada por Inteligencia Artificial.</p>
 <hr>
-<h2>📌 ¿Qué es PrepáraT?</h2>
-<p><strong>PrepáraT</strong> es una aplicación web full-stack que permite a desarrolladores prepararse para entrevistas técnicas mediante:</p>
-<ul>
-<li>🤖 <strong>Generación de preguntas con IA</strong> (OpenAI GPT-4 y Google Gemini)</li>
-<li>🎤 <strong>Reconocimiento de voz</strong> para respuestas naturales (Web Speech API)</li>
-<li>📊 <strong>Evaluación automática</strong> con feedback detallado y puntuación</li>
-<li>📈 <strong>Dashboard de estadísticas</strong> con gráficos de rendimiento</li>
-<li>📄 <strong>Reportes exportables</strong> en PDF y CSV</li>
-<li>🌍 <strong>Soporte multiidioma</strong> (Español, Inglés, Francés, Alemán)</li>
-<li>🎨 <strong>Modo oscuro/claro</strong> para mejor experiencia de usuario</li>
-<li>💳 <strong>Sistema de suscripciones</strong> (Free y Premium con PayPal)</li>
-</ul>
-<hr>
-<h2>🏗️ Arquitectura del Proyecto</h2>
-<pre><code>┌─────────────────────────────────────────┐
-│         FRONTEND (React 18)             │
-│   Vite + React Router + Zustand        │
-│   Tailwind CSS + i18next                │
-└──────────────┬──────────────────────────┘
-               │ REST API (Axios)
-┌──────────────▼──────────────────────────┐
-│         BACKEND (Node.js)               │
-│   Express + MongoDB + JWT               │
-│   OpenAI API + Gemini API + PayPal     │
-└──────────────┬──────────────────────────┘
-               │
-┌──────────────▼──────────────────────────┐
-│      BASE DE DATOS (MongoDB Atlas)      │
-│   Users, Interviews, Responses, Stats   │
-└─────────────────────────────────────────┘
-</code></pre>
-<hr>
-<h2>📚 Guía de Navegación por la Wiki</h2>
-<p>Esta Wiki está organizada en secciones para facilitar la comprensión del proyecto:</p>
-<h3>🏠 <a href="https://claude.ai/chat/Home">Home</a> (Esta página)</h3>
-<p>Presentación general del proyecto, arquitectura y guía de navegación.</p>
-<h3>🔄 <a href="https://claude.ai/chat/Metodolog%C3%ADa-SCRUM">Metodología SCRUM</a></h3>
-<p>Explicación detallada de cómo hemos implementado SCRUM:</p>
-<ul>
-<li>Ceremonias (Planning, Daily, Review, Retrospective)</li>
-<li>Duración de sprints (1 semana)</li>
-<li>Artefactos (Product Backlog, Sprint Backlog, Increment)</li>
-<li>Definition of Done</li>
-<li>Gestión con GitHub Projects</li>
-</ul>
-<h3>👥 <a href="https://claude.ai/chat/Roles-del-Equipo">Roles del Equipo</a></h3>
-<p>Tabla completa con roles rotativos por sprint:</p>
-<ul>
-<li>Scrum Master</li>
-<li>Tech Lead</li>
-<li>QA Lead</li>
-<li>DevOps Lead</li>
-<li>Matriz de responsabilidades (RACI)</li>
-<li>Responsabilidades específicas de cada rol</li>
-</ul>
-<h3>📅 <a href="https://claude.ai/chat/Planificaci%C3%B3n-de-Sprints">Planificación de Sprints</a></h3>
-<p>Planificación completa de los 6 sprints del proyecto:</p>
-<ul>
-<li>Sprint 1: Setup Base e Infraestructura ✅</li>
-<li>Sprint 2: CRUD y Autenticación ✅</li>
-<li>Sprint 3: Integración IA (OpenAI/Gemini) 🔄</li>
-<li>Sprint 4: Reportes y Analytics 📅</li>
-<li>Sprint 5: Validación y Optimización 📅</li>
-<li>Sprint 6: Documentación y CI/CD 📅</li>
-</ul>
-<p>Cada sprint incluye:</p>
-<ul>
-<li>Fechas de inicio y fin</li>
-<li>Objetivos específicos</li>
-<li>Tareas asignadas (Backend, Frontend, DevOps)</li>
-<li>Story Points y velocidad del equipo</li>
-<li>Criterios de aceptación</li>
-<li>Riesgos identificados y mitigaciones</li>
-<li>Retrospectivas (sprints completados)</li>
-</ul>
-<hr>
-<h2>🛠️ Tecnologías Utilizadas</h2>
-<h3>Frontend</h3>
-
-Tecnología | Versión | Uso
--- | -- | --
-React | 18.3.1 | Framework principal
-Vite | 5.4.11 | Build tool y dev server
-React Router | 6.28.0 | Enrutamiento SPA
-Zustand | 5.0.2 | State management
-Axios | 1.7.9 | HTTP client
-i18next | 23.16.8 | Internacionalización
-Recharts | 2.14.1 | Gráficos y visualización
-React Toastify | 11.0.2 | Notificaciones
-
-
-<hr>
-<h2>📞 Contacto</h2>
-<p>Para preguntas, sugerencias o reporte de bugs:</p>
-<ul>
-<li><strong>Issues en GitHub:</strong> https://github.com/Agsergio04/proyecto-intermodular-david/issues</li>
-<li><strong>Email del equipo:</strong> preparat.team@gmail.com</li>
-<li><strong>Sergio García:</strong> sergio.garcia@preparat.com</li>
-<li><strong>Pablo Sanz:</strong> pablo.sanz@preparat.com</li>
-</ul>
-<hr>
-<h2>📜 Licencia</h2>
-<p>Este proyecto es un proyecto académico desarrollado para el módulo de <strong>Proyecto Intermodular</strong> del ciclo formativo de <strong>Desarrollo de Aplicaciones Web (DAW)</strong>.</p>
-<p><strong>Año académico:</strong> 2024-2025<br>
-<strong>Centro educativo:</strong> [Nombre del instituto]<br>
-<strong>Tutor/Profesor:</strong> [Nombre del profesor]</p>
-<hr>
-<p><strong>¡Gracias por visitar la Wiki de PrepáraT! 🚀</strong></p>
-<p><em>Última actualización: 11 de diciembre de 2024</em></p></body></html><!--EndFragment-->
-</body>
-</html># 🎯 PrepáraT (InterviewAI) - Wiki del Proyecto
-
-Bienvenido a la Wiki oficial del proyecto **PrepáraT (InterviewAI)**, una plataforma innovadora de preparación para entrevistas técnicas potenciada por Inteligencia Artificial.
-
----
-
 ## 📌 ¿Qué es PrepáraT?
 
 **PrepáraT** es una aplicación web full-stack que permite a desarrolladores prepararse para entrevistas técnicas mediante:
@@ -132,28 +16,7 @@ Bienvenido a la Wiki oficial del proyecto **PrepáraT (InterviewAI)**, una plata
 - 🎨 **Modo oscuro/claro** para mejor experiencia de usuario
 - 💳 **Sistema de suscripciones** (Free y Premium con PayPal)
 
----
 
-## 🏗️ Arquitectura del Proyecto
-
-```
-┌─────────────────────────────────────────┐
-│         FRONTEND (React 18)             │
-│   Vite + React Router + Zustand        │
-│   Tailwind CSS + i18next                │
-└──────────────┬──────────────────────────┘
-               │ REST API (Axios)
-┌──────────────▼──────────────────────────┐
-│         BACKEND (Node.js)               │
-│   Express + MongoDB + JWT               │
-│   OpenAI API + Gemini API + PayPal     │
-└──────────────┬──────────────────────────┘
-               │
-┌──────────────▼──────────────────────────┐
-│      BASE DE DATOS (MongoDB Atlas)      │
-│   Users, Interviews, Responses, Stats   │
-└─────────────────────────────────────────┘
-```
 
 ---
 
@@ -341,8 +204,6 @@ npm run dev  # Puerto 5173
 | **GitHub Projects** | https://github.com/users/Agsergio04/projects/1 |
 | **Issues** | https://github.com/Agsergio04/proyecto-intermodular-david/issues |
 | **Pull Requests** | https://github.com/Agsergio04/proyecto-intermodular-david/pulls |
-| **Figma Designs** | [Enlace si existe] |
-| **Aplicación Desplegada** | [Pendiente Sprint 6] |
 
 ---
 
@@ -361,9 +222,9 @@ Para preguntas, sugerencias o reporte de bugs:
 
 Este proyecto es un proyecto académico desarrollado para el módulo de **Proyecto Intermodular** del ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**.
 
-**Año académico:** 2024-2025  
-**Centro educativo:** [Nombre del instituto]  
-**Tutor/Profesor:** [Nombre del profesor]
+**Año académico:** 2025-2026
+**Centro educativo:** IES Rafael Alberti 
+**Tutor/Profesor:** David
 
 ---
 
