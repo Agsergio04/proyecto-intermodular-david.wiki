@@ -279,19 +279,6 @@ Estado: ✅ Desplegable en staging
 <li>Añadir tests E2E con Cypress</li>
 </ul>
 <hr>
-<h2>📚 Recursos Adicionales</h2>
-<h3>Documentación SCRUM Oficial</h3>
-<ul>
-<li><a href="https://scrumguides.org/">Scrum Guide</a> - Guía oficial de Scrum.org</li>
-<li><a href="https://www.scrum.org/">Scrum.org</a> - Recursos y training</li>
-</ul>
-<h3>Nuestros Documentos</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Roles-del-Equipo">Roles del Equipo</a> - Rotación de roles por sprint</li>
-<li><a href="https://claude.ai/chat/Planificaci%C3%B3n-de-Sprints">Planificación de Sprints</a> - Detalles de los 6 sprints</li>
-<li><a href="https://claude.ai/docs/recursos.md"><code>/docs/recursos.md</code></a> - Gestión de recursos y tiempos</li>
-</ul>
-<hr>
 <h2>🙌 Conclusión</h2>
 <p>La implementación de SCRUM en PrepáraT nos ha permitido:</p>
 <p>✅ <strong>Entregas incrementales</strong> cada semana<br>
