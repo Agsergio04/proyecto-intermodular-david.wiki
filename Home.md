@@ -216,7 +216,6 @@ npm run dev  # Puerto 5173
 Para preguntas, sugerencias o reporte de bugs:
 
 - **Issues en GitHub:** https://github.com/Agsergio04/proyecto-intermodular-david/issues
-- **Email del equipo:** preguntat.team@gmail.com
 - **Sergio García:** sergio.garcia@preguntat.com
 - **Pablo Sanz:** pablo.sanz@preguntat.com
 
