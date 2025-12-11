@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🎯 PrepáraT (InterviewAI) - Wiki del Proyecto</h1>
-<p>Bienvenido a la Wiki oficial del proyecto <strong>PrepáraT (InterviewAI)</strong>, una plataforma innovadora de preparación para entrevistas técnicas potenciada por Inteligencia Artificial.</p>
+<!--StartFragment--><html><head></head><body><h1>🎯 PreguntaT - Wiki del Proyecto</h1>
+<p>Bienvenido a la Wiki oficial del proyecto <strong>PreguntaT</strong>, una plataforma innovadora de preparación para entrevistas técnicas potenciada por Inteligencia Artificial.</p>
 <hr>
-## 📌 ¿Qué es PrepáraT?
+## 📌 ¿Qué es PreguntaT?
 
-**PrepáraT** es una aplicación web full-stack que permite a desarrolladores prepararse para entrevistas técnicas mediante:
+**PreguntaT** es una aplicación web full-stack que permite a desarrolladores prepararse para entrevistas técnicas mediante:
 
 - 🤖 **Generación de preguntas con IA** (OpenAI GPT-4 y Google Gemini)
 - 🎤 **Reconocimiento de voz** para respuestas naturales (Web Speech API)
@@ -216,9 +216,9 @@ npm run dev  # Puerto 5173
 Para preguntas, sugerencias o reporte de bugs:
 
 - **Issues en GitHub:** https://github.com/Agsergio04/proyecto-intermodular-david/issues
-- **Email del equipo:** preparat.team@gmail.com
-- **Sergio García:** sergio.garcia@preparat.com
-- **Pablo Sanz:** pablo.sanz@preparat.com
+- **Email del equipo:** preguntat.team@gmail.com
+- **Sergio García:** sergio.garcia@preguntat.com
+- **Pablo Sanz:** pablo.sanz@preguntat.com
 
 ---
 
@@ -232,6 +232,6 @@ Este proyecto es un proyecto académico desarrollado para el módulo de **Proyec
 
 ---
 
-**¡Gracias por visitar la Wiki de PrepáraT! 🚀**
+**¡Gracias por visitar la Wiki de PreguntaT! 🚀**
 
 _Última actualización: 11 de diciembre de 2024_
