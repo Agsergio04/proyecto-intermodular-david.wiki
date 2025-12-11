@@ -24,7 +24,7 @@
 
 Esta Wiki está organizada en secciones para facilitar la comprensión del proyecto:
 
-### 🏠 [[Home](https://claude.ai/chat/Home)](./Home) 
+### 🏠 Home 
 Presentación general del proyecto, arquitectura y guía de navegación.
 
 ### 🔄 [[Metodología SCRUM](https://github.com/Agsergio04/proyecto-intermodular-david/wiki/Metodolog%C3%ADa-SCRUM)]
@@ -44,7 +44,7 @@ Tabla completa con roles rotativos por sprint:
 - Matriz de responsabilidades (RACI)
 - Responsabilidades específicas de cada rol
 
-### 📅 [[Planificación de Sprints](https://claude.ai/chat/Planificaci%C3%B3n-de-Sprints)](./Planificación-de-Sprints)
+### 📅 [[Planificación de Sprints](https://github.com/Agsergio04/proyecto-intermodular-david/wiki/Planificaci%C3%B3n-de-Sprints)]
 Planificación completa de los 6 sprints del proyecto:
 - Sprint 1: Setup Base e Infraestructura ✅
 - Sprint 2: CRUD y Autenticación ✅
