@@ -1,8 +1,8 @@
-# Roles del Equipo - PrepáraT
+# Roles del Equipo - PreguntaT
 
 ## Introducción
 
-El proyecto PrepáraT implementa un **sistema de roles rotativos** para fomentar el desarrollo de habilidades transversales, evitar cuellos de botella en el conocimiento y mejorar el ownership del equipo.
+El proyecto PreguntaT implementa un **sistema de roles rotativos** para fomentar el desarrollo de habilidades transversales, evitar cuellos de botella en el conocimiento y mejorar el ownership del equipo.
 
 Cada sprint (1 semana), los roles técnicos rotan entre los 2 miembros del equipo de desarrollo.
 
