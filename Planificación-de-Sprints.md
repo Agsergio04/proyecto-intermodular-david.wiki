@@ -2,7 +2,7 @@
 
 ## Visión General
 
-El proyecto InterviewAI se estructura en **6 sprints** con una duración de **1 semana cada uno**, siguiendo una secuencia lógica de desarrollo desde la configuración inicial hasta el despliegue en producción y optimizaciones finales.
+El proyecto PreguntaT se estructura en **6 sprints** con una duración de **1 semana cada uno**, siguiendo una secuencia lógica de desarrollo desde la configuración inicial hasta el despliegue en producción y optimizaciones finales.
 
 **Duración Total del Proyecto:** 6 semanas
 **Equipo:** 2 Desarrolladores Full-Stack (1 Backend/DevOps, 1 Frontend)
@@ -844,15 +844,15 @@ Una tarea se considera **"Done"** cuando:
 
 ## Conclusión
 
-Este plan de 6 sprints proporciona una **hoja de ruta clara y estructurada** para el desarrollo de InterviewAI, con:
+Este plan de 6 sprints proporciona una **hoja de ruta clara y estructurada** para el desarrollo de PreguntaT, con:  
 
-✅ **Objetivos específicos y medibles** por sprint
-✅ **Secuencia lógica** de desarrollo con fechas reales
-✅ **Dependencias claramente identificadas**
-✅ **Asignación de recursos** realista
-✅ **Criterios de aceptación** bien definidos
-✅ **Gestión de riesgos** proactiva
-✅ **Documentación completa** del plan
+✅ **Objetivos específicos y medibles** por sprint  
+✅ **Secuencia lógica** de desarrollo con fechas reales  
+✅ **Dependencias claramente identificadas**  
+✅ **Asignación de recursos** realista  
+✅ **Criterios de aceptación** bien definidos  
+✅ **Gestión de riesgos** proactiva  
+✅ **Documentación completa** del plan  
 
 **Período Total:** 31 de octubre - 11 de diciembre de 2025 (6 semanas)
 **Horas Estimadas:** 202 horas (100h Backend + 93h Frontend)
