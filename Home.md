@@ -1,20 +1,20 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>🎯 PreguntaT - Wiki del Proyecto</h1>
+<!--StartFragment--><html><head></head><body><h1>PreguntaT - Wiki del Proyecto</h1>
 <p>Bienvenido a la Wiki oficial del proyecto <strong>PreguntaT</strong>, una plataforma innovadora de preparación para entrevistas técnicas potenciada por Inteligencia Artificial.</p>
 <hr>
 ## 📌 ¿Qué es PreguntaT?
 
 **PreguntaT** es una aplicación web full-stack que permite a desarrolladores prepararse para entrevistas técnicas mediante:
 
-- 🤖 **Generación de preguntas con IA** (OpenAI GPT-4 y Google Gemini)
-- 🎤 **Reconocimiento de voz** para respuestas naturales (Web Speech API)
-- 📊 **Evaluación automática** con feedback detallado y puntuación
-- 📈 **Dashboard de estadísticas** con gráficos de rendimiento
-- 📄 **Reportes exportables** en PDF y CSV
-- 🌍 **Soporte multiidioma** (Español, Inglés, Francés, Alemán)
-- 🎨 **Modo oscuro/claro** para mejor experiencia de usuario
-- 💳 **Sistema de suscripciones** (Free y Premium con PayPal)
+- **Generación de preguntas con IA** (OpenAI GPT-4 y Google Gemini)
+- **Reconocimiento de voz** para respuestas naturales (Web Speech API)
+- **Evaluación automática** con feedback detallado y puntuación
+- **Dashboard de estadísticas** con gráficos de rendimiento
+- **Reportes exportables** en PDF y CSV
+- **Soporte multiidioma** (Español, Inglés, Francés, Alemán)
+- **Modo oscuro/claro** para mejor experiencia de usuario
+- **Sistema de suscripciones** (Free y Premium con PayPal)
 
 
 
